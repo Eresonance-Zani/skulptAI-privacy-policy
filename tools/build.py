@@ -23,7 +23,7 @@ TOOLS = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(TOOLS)
 
 DOCS = {
-    'policy':  {'dir': SITE,                           'nodes': 126},
+    'policy':  {'dir': SITE,                           'nodes': 136},
     'support': {'dir': os.path.join(SITE, 'support'),  'nodes': None},
 }
 

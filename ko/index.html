@@ -120,7 +120,7 @@
 <p class="translation-note">본 페이지는 이해를 돕기 위한 번역본입니다. <a href="../">영문본</a>이 정본이며, 해석에 차이가 있는 경우 영문본이 우선합니다.</p>
 
 <h1>SkulptAI 개인정보 처리방침</h1>
-<p class="subtitle">시행일: 2026년 1월 4일 &nbsp;|&nbsp; 최종 업데이트: 2026년 8월 22일</p>
+<p class="subtitle">시행일: 2026년 1월 4일 &nbsp;|&nbsp; 최종 업데이트: 2026년 12월 31일</p>
 
 <!-- Introduction -->
 <div class="intro-box">
@@ -153,7 +153,7 @@
     </div>
     <div class="item">
         <p class="item-label">피부 분석 데이터</p>
-        <p class="item-desc">IGA, CEA, 수분 점수 등의 지표와 스킨케어 이력.</p>
+        <p class="item-desc">피부 트러블, 홍조, 수분 점수 등의 지표와 스킨케어 기록.</p>
     </div>
     <div class="item">
         <p class="item-label">직접 입력하신 미용 시술 이력 <span class="sensitive-tag">민감정보</span></p>
@@ -182,7 +182,7 @@
     </div>
     <div class="item">
         <p class="item-label">AI 분석 — 실제로 전송되는 내용</p>
-        <p class="item-desc">퀵 스캔은 사진을 Google Gemini AI로 전송하며, TrueDepth를 사용할 수 있는 경우 여섯 개 안면 부위에 대해 깊이에서 산출한 밀리미터 단위의 선 측정값과 얼굴-카메라 거리도 프롬프트 내 텍스트로 함께 전송합니다. 3D 스캔은 촬영에서 추출한 정지 프레임을 전송합니다. 이를 명확히 밝히는 이유는 "3D 스캔은 iPhone 안에 머문다"는 설명이 깊이 맵과 메시에 대해서는 사실이지만, 그것만으로는 잘못된 인상을 줄 수 있기 때문입니다. 해당 깊이 데이터에서 산출된 수치는 요청과 함께 전송됩니다. 그 외에 귀하의 얼굴에서 파생된 정보는 전송되지 않습니다.</p>
+        <p class="item-desc">Google Gemini AI로 전송되는 내용은 스캔 종류에 따라 다릅니다. 퀵 스캔: 사진 한 장과, TrueDepth를 사용할 수 있는 경우 여섯 개 얼굴 부위의 깊이 기반 주름 깊이(밀리미터)와 얼굴-카메라 거리를 텍스트로 함께 전송합니다. 3D 스캔: 각 동작이 최대일 때 촬영한 사진 열 장, 각 동작의 ARKit 블렌드셰이프 값, 그리고 나이를 전송합니다. 얼굴 평가에서는 같은 사진을 나이, 성별, 인종, 피부 타입과 함께 사용합니다. 깊이 맵 자체, 3D 메시, 얼굴 텍스처는 절대 전송되지 않습니다.</p>
     </div>
     <div class="item">
         <p class="item-label">당사가 하지 않는 일</p>
@@ -194,7 +194,30 @@
     </div>
     <div class="item">
         <p class="item-label">귀하의 통제권</p>
-        <p class="item-desc">파생된 모든 분석 데이터는 설정 → "내 데이터 삭제"(Settings → Delete My Data)에서 언제든지 삭제할 수 있습니다.</p>
+        <p class="item-desc">데이터는 앱에서 언제든지 삭제할 수 있습니다: 더보기 → 계정 → 계정 삭제(More → Account → Delete Account). 스캔, 루틴, 프로필, 디지털 트윈과 계정 자체가 삭제됩니다.</p>
+    </div>
+</div>
+
+<!-- Digital Twin -->
+<div class="disclosure">
+    <h2>디지털 트윈: 무엇이 어디에 보관되는가</h2>
+    <p>디지털 트윈을 만들면 얼굴 데이터는 다음과 같이 처리됩니다:</p>
+
+    <div class="item">
+        <p class="item-label">휴대폰에만 남는 것</p>
+        <p class="item-desc">디지털 트윈은 휴대폰에서 만들어지고 휴대폰에 저장됩니다. 얼굴의 3D 모델과, 눈·머리카락·귀·목이 담긴 원본 사진이 여기에 포함됩니다. 이 데이터는 당사나 Google로 전송되지 않습니다. 휴대폰을 백업하면 트윈도 그 백업에 포함됩니다.</p>
+    </div>
+    <div class="item">
+        <p class="item-label">전송되는 것</p>
+        <p class="item-desc">디지털 트윈 스캔은 사진이나 얼굴 데이터를 전송하지 않습니다. AI 인사이트를 요청하는 경우에만 스캔 점수와 볼륨 결과, 스캔 횟수, 나이, 성별, 피부 타입이 이름과 사진 없이 텍스트로 Google Gemini에 전송됩니다.</p>
+    </div>
+    <div class="item">
+        <p class="item-label">계정에 저장되는 것</p>
+        <p class="item-desc">디지털 트윈 이용 조건에 동의했는지 여부와 그 시점(조건 버전, 앱 버전, 언어 포함), 3개월 무료 기간이 시작되는 첫 트윈을 만든 날, 그리고 보내 주신 의견. 동의 기록은 나중에 변경할 수 없습니다. 합의한 내용을 이용자와 당사 모두가 확인할 수 있도록 하기 위함입니다.</p>
+    </div>
+    <div class="item">
+        <p class="item-label">보관 기간과 삭제 방법</p>
+        <p class="item-desc">중단된 트윈을 완성하기 위해 보관한 사진은 7일이 지난 뒤 앱을 처음 열 때 삭제됩니다. 트윈은 직접 삭제할 때까지 유지됩니다. 삭제하려면 트윈의 날짜를 길게 누르세요. 계정을 삭제하면(더보기 → 계정 → 계정 삭제) 해당 휴대폰의 트윈과 계정에 저장된 모든 정보가 삭제됩니다.</p>
     </div>
 </div>
 

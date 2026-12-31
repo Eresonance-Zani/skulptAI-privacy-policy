@@ -120,7 +120,7 @@
 <p class="translation-note">本页为方便阅读所提供的译文。<a href="../">英文版</a>为正式文本，如有歧义，以英文版为准。</p>
 
 <h1>SkulptAI 隐私政策</h1>
-<p class="subtitle">生效日期：2026年1月4日 &nbsp;|&nbsp; 最后更新：2026年8月22日</p>
+<p class="subtitle">生效日期：2026年1月4日 &nbsp;|&nbsp; 最后更新：2026年12月31日</p>
 
 <!-- Introduction -->
 <div class="intro-box">
@@ -153,7 +153,7 @@
     </div>
     <div class="item">
         <p class="item-label">皮肤分析数据</p>
-        <p class="item-desc">IGA、CEA、水润度评分等指标，以及护肤记录。</p>
+        <p class="item-desc">瑕疵、泛红、水分评分等指标，以及护肤记录。</p>
     </div>
     <div class="item">
         <p class="item-label">你自行申报的医美治疗记录 <span class="sensitive-tag">敏感</span></p>
@@ -182,7 +182,7 @@
     </div>
     <div class="item">
         <p class="item-label">AI 分析 — 实际发送的内容</p>
-        <p class="item-desc">快速扫描会将照片发送至 Google Gemini AI；当 TrueDepth 可用时，还会以提示文本的形式一并发送六个面部区域由深度推算的线条测量值（以毫米为单位），以及你的面部到摄像头的距离。3D 扫描则发送从拍摄中提取的静态帧。我们明确说明这一点，是因为“3D 扫描留在你的 iPhone 上”这句话对深度图和网格而言是真实的，但单独来看会造成误解：由该深度数据推算出的数值，确实会随请求一并发送。除此之外，不会发送任何其他由你面部衍生的数据。</p>
+        <p class="item-desc">发送给 Google Gemini AI 的内容取决于扫描类型。快速扫描：一张照片；当 TrueDepth 可用时，还会以文本形式一并发送六个面部区域由深度数据得出的纹路深度（以毫米为单位）以及您的面部到摄像头的距离。3D 扫描：每个动作达到峰值时拍摄的十张照片、每个动作的 ARKit 混合形状数值，以及您的年龄；面部评估会使用同样这些照片，并附上您的年龄、性别、族裔和皮肤类型。深度图本身、3D 网格和面部纹理从不传输。</p>
     </div>
     <div class="item">
         <p class="item-label">我们绝不会做的事</p>
@@ -194,7 +194,30 @@
     </div>
     <div class="item">
         <p class="item-label">你的控制权</p>
-        <p class="item-desc">你可以随时通过“设置 → 删除我的数据”（Settings → Delete My Data）删除所有衍生的分析数据。</p>
+        <p class="item-desc">您可以随时在应用中删除您的数据：“更多”→“账户”→“删除账户”（More → Account → Delete Account）。这会删除您的扫描、护理流程、个人资料、数字孪生以及账户本身。</p>
+    </div>
+</div>
+
+<!-- Digital Twin -->
+<div class="disclosure">
+    <h2>您的数字孪生：保存什么，保存在哪里</h2>
+    <p>如果您创建数字孪生，您的面部数据将按以下方式处理：</p>
+
+    <div class="item">
+        <p class="item-label">保留在您手机上的内容</p>
+        <p class="item-desc">您的数字孪生在您的手机上生成并保存在手机上：包括您面部的3D模型，以及用来生成它的照片，其中有您的眼睛、头发、耳朵和颈部。这些内容不会发送给我们或 Google。如果您备份手机，您的数字孪生也会包含在备份中。</p>
+    </div>
+    <div class="item">
+        <p class="item-label">会发送的内容</p>
+        <p class="item-desc">数字孪生扫描不会发送任何照片或面部数据。只有当您请求 AI 洞察时，您的扫描评分和容积结果、扫描次数、年龄、性别和皮肤类型才会以文本形式发送给 Google Gemini，不含您的姓名，也不含任何照片。</p>
+    </div>
+    <div class="item">
+        <p class="item-label">随您的账户保存的内容</p>
+        <p class="item-desc">您是否以及何时接受了数字孪生的条款（包括条款版本、应用版本和语言）；您创建第一个数字孪生的日期，三个月免费期从这一天开始计算；以及您选择发送的反馈。您的接受记录之后无法更改，以便您和我们都能证明当时同意的内容。</p>
+    </div>
+    <div class="item">
+        <p class="item-label">保存多久，以及如何删除</p>
+        <p class="item-desc">为完成中断的数字孪生而保留的照片，会在7天后您下次打开应用时删除。数字孪生会一直保留，直到您将其删除：长按它的日期即可。删除账户（“更多”→“账户”→“删除账户”）会删除该手机上的数字孪生，以及随账户保存的所有内容。</p>
     </div>
 </div>
 
